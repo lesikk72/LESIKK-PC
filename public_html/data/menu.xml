@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<menu>
+  <item href="index.php" page="home">Главная</item>
+  <item href="catalog.php" page="catalog">Каталог</item>
+  <item href="about.php" page="about">О магазине</item>
+</menu>

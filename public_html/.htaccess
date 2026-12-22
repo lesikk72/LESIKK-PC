@@ -1,0 +1,5 @@
+Options -Indexes
+DirectoryIndex index.php index.html
+<FilesMatch "^(app\.php|config\.php|create-admin\.php|database\.sql|migration\.sql|README.*|\.env.*)$">
+    Require all denied
+</FilesMatch>
