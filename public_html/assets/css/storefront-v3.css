@@ -2033,3 +2033,51 @@ textarea {
 @media (max-width: 685px) {
     .account-nav .admin-link { font-size: .75rem; }
 }
+
+/* Общие скругления для кнопок, карточек и полей. */
+.shop-hero {
+    border-radius: 26px;
+}
+.category-section .front-categories a {
+    border-radius: 20px;
+}
+.category-image {
+    border-radius: 14px;
+}
+.product-card {
+    border-radius: 22px;
+}
+.product-card .product-photo {
+    border-radius: 15px;
+}
+.btn,
+.add-btn,
+.cart-link {
+    border-radius: 15px;
+}
+input,
+select,
+textarea {
+    border-radius: 14px;
+}
+.catalog-filters,
+.checkout,
+.auth-card,
+.xml-results,
+.cart-item,
+.stats article,
+.form-panel,
+.product-edit,
+.cms-form {
+    border-radius: 20px;
+}
+@media (max-width: 685px) {
+    .shop-hero,
+    .product-card,
+    .category-section .front-categories a {
+        border-radius: 16px;
+    }
+    .product-card .product-photo {
+        border-radius: 12px;
+    }
+}

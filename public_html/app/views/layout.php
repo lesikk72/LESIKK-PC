@@ -79,7 +79,7 @@ function site_top(
 ): ?><link rel="canonical" href="<?= e(
     rtrim($canonical, '/') . '/' . $routes[$page],
 ) ?>"><?php endif; ?>
-<link rel="icon" href="assets/img/favicon.svg"><link rel="stylesheet" href="assets/vendor/bootstrap.min.css"><link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="assets/img/favicon.svg"><link rel="stylesheet" href="assets/vendor/bootstrap.min.css"><link rel="stylesheet" href="assets/css/storefront-v3.css">
 <meta name="csrf-token" content="<?= e(csrf()) ?>">
 <script src="assets/vendor/jquery.min.js" defer></script><script src="assets/js/script.js" defer></script>
 </head><body data-page="<?= e($page) ?>">
