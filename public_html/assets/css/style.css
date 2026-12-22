@@ -669,7 +669,7 @@ textarea {
 .auth-card {
     max-width: 825px;
     display: grid;
-    grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
     margin-inline: auto;
     padding: 0;
     overflow: hidden;
@@ -684,7 +684,9 @@ textarea {
     border-top: 3px solid #376cce;
 }
 .auth-card h1 {
-    font-size: clamp(1.9rem, 3.6vw, 2.95rem);
+    font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
 }
 .auth-fields .btn,
 .cms-form .btn {
@@ -1429,5 +1431,11 @@ textarea::placeholder {
     .product-card:hover {
         transform: translateY(-2px);
         box-shadow: 0 5px 14px #10182244;
+    }
+}
+
+@media (max-width: 720px) {
+    .auth-card {
+        grid-template-columns: minmax(0, 1fr);
     }
 }
